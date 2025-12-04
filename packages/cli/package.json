@@ -1,0 +1,62 @@
+{
+  "name": "@veloui/cli",
+  "version": "0.1.0",
+  "description": "VeloUI CLI - CLI tool for installing VeloUI components",
+  "main": "dist/index.js",
+  "bin": {
+    "veloui": "dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "copy-registry": "node scripts/copy-registry.js",
+    "build": "npm run copy-registry && tsc && chmod +x dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist",
+    "registry",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/veloui.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/veloui#readme",
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/veloui/issues"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "prompts": "^2.4.2",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "fs-extra": "^11.2.0",
+    "execa": "^8.0.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "veloui",
+    "cli",
+    "components",
+    "ui",
+    "react",
+    "typescript",
+    "tailwind",
+    "tailwindcss",
+    "radix-ui",
+    "component-library",
+    "design-system",
+    "shadcn",
+    "vite",
+    "nextjs"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT"
+}

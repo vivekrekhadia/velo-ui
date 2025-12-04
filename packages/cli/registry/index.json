@@ -1,0 +1,40 @@
+{
+  "version": "0.1.0",
+  "components": [
+    {
+      "name": "button",
+      "description": "A versatile button component with multiple variants and sizes",
+      "files": ["button.tsx"],
+      "dependencies": [],
+      "registryDependencies": ["@radix-ui/react-slot"]
+    },
+    {
+      "name": "input",
+      "description": "A styled input component with focus states",
+      "files": ["input.tsx"],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "card",
+      "description": "A card container with header, content, and footer sections",
+      "files": ["card.tsx"],
+      "dependencies": [],
+      "registryDependencies": []
+    },
+    {
+      "name": "dialog",
+      "description": "A modal dialog with backdrop and animations",
+      "files": ["dialog.tsx"],
+      "dependencies": [],
+      "registryDependencies": ["@radix-ui/react-dialog"]
+    },
+    {
+      "name": "select",
+      "description": "A custom select dropdown with keyboard navigation",
+      "files": ["select.tsx"],
+      "dependencies": [],
+      "registryDependencies": ["@radix-ui/react-select"]
+    }
+  ]
+}
